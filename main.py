@@ -38,7 +38,7 @@ def main():
     perpus = Perpustakaan(db)
 
     while True:
-        print("\n=== PERPUSTAKAAN ===")
+        print("\n=== SISTEM INFORMASI PERPUSTAKAAN ===")
         print("1. Tambah buku")
         print("2. Cari buku")
         print("3. Ubah buku")
