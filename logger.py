@@ -1,3 +1,4 @@
+# Class Logger bertugas mencatat dan menampilkan riwayat aktivitas pengguna ke database MySQL
 class Logger:
     def __init__(self, db):
         self.__db = db
