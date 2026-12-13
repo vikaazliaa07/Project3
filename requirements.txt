@@ -1,1 +1,1 @@
-mysql-connector-python
+PyMySQL>=1.1
