@@ -2,11 +2,11 @@
 
 | No | Nama | Tugas | File |
 |---|---|---|---|
-| 1 | Ammar Rozan Annafi (Ketua) | Membuat repo GitHub, class `Database`, `config.py`, `main.py`, review & merge Pull Request | `database.py`, `config.py`, `main.py` |
-| 2 | ……………… | Class `Buku`, setup database di laptop server (XAMPP, firewall) | `buku.py`, `sql/schema.sql` |
-| 3 | ……………… | Class `Perpustakaan` (tambah, cari, ubah, hapus) | `perpustakaan.py` |
-| 4 | ……………… | Class `Logger` dan tabel `log_aktivitas` | `logger.py` |
-| 5 | ……………… | Class `AplikasiConsole` (menu, input, konfirmasi hapus) | `aplikasi_console.py` |
+| 1 | Bilqis | Membuat repo GitHub, class `Database`, `config.py`, `main.py`, review & merge Pull Request | `database.py`, `config.py`, `main.py` |
+| 2 | Vika | Class `Buku`, setup database di laptop server (XAMPP, firewall) | `buku.py`, `sql/schema.sql` |
+| 3 | Yumna | Class `Perpustakaan` (tambah, cari, ubah, hapus) | `perpustakaan.py` |
+| 4 | Vanes | Class `Logger` dan tabel `log_aktivitas` | `logger.py` |
+| 5 | Galih | Class `AplikasiConsole` (menu, input, konfirmasi hapus) | `aplikasi_console.py` |
 
 ## Alur Logika
 
