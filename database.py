@@ -1,7 +1,5 @@
 import pymysql
-
 import config
-
 
 class Database:
     def __init__(self):
