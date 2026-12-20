@@ -15,14 +15,12 @@ class Database:
         )
 
     def eksekusi(self, query, data=()):
-        # untuk INSERT, UPDATE, DELETE
         cursor = self.__koneksi.cursor()
         jumlah = cursor.execute(query, data)
         cursor.close()
         return jumlah
 
     def ambil_satu(self, query, data=()):
-        # untuk SELECT satu baris
         cursor = self.__koneksi.cursor()
         cursor.execute(query, data)
         hasil = cursor.fetchone()
@@ -30,7 +28,6 @@ class Database:
         return hasil
 
     def ambil_semua(self, query, data=()):
-        # untuk SELECT banyak baris
         cursor = self.__koneksi.cursor()
         cursor.execute(query, data)
         hasil = cursor.fetchall()
