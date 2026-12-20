@@ -6,7 +6,6 @@ class Buku:
         self.__penerbit = penerbit
         self.__tahun = tahun
 
-    # getter
     def get_kode(self):
         return self.__kode
 
@@ -22,7 +21,6 @@ class Buku:
     def get_tahun(self):
         return self.__tahun
 
-    # setter (kode tidak punya setter karena tidak boleh diubah)
     def set_judul(self, judul):
         self.__judul = judul
 
